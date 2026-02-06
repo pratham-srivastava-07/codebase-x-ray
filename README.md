@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Status](https://img.shields.io/badge/status-production--ready-green.svg)
 
-## ❓ Why Codebase X-Ray?
+## Why Codebase X-Ray?
 
 We've all been there: you clone a new repository, open it in your editor, and are immediately overwhelmed by a sea of folders and files. "Where do I start?", "Which files are the most important?", "How is everything connected?"
 
@@ -20,14 +20,14 @@ It acts as a medical scan for your code, providing an instant visual intuition o
 
 Whether you are auditing legacy code, onboarding to a new team, or reviewing an open-source library, X-Ray gives you the high-level context you need to dive in with confidence.
 
-## 🚀 How It Helps
+## How It Helps
 
 - **For Onboarding**: New developers can grasp the "shape" of the system immediately.
 - **For Refactoring**: Identify "God objects" (large, complex files) that need splitting.
 - **For Review**: Quickly verify if a PR touches critical/complex areas of the system.
 - **For Learning**: Explore extensive open-source projects like React or Next.js to see how pros structure their code.
 
-## ✨ Key Features
+## Key Features
 
 - **GitHub Repository Analysis**: Paste any public GitHub URL to instantly visualize its structure.
 - **Local Folder Upload**: Analyze local projects directly in the browser.
@@ -37,18 +37,18 @@ Whether you are auditing legacy code, onboarding to a new team, or reviewing an 
   - **Complexity**: Hover to see Cyclomatic Complexity scores.
 - **Dependency Graph**: Visualization of how your files import each other.
 - **Deep Metrics**: Calculates LoC (Lines of Code), Size, and Halstead Complexity.
-- **Modern UI**: "Crazy" futuristic aesthetic with smooth animations and glassmorphism.
+- **Modern UI**: Futuristic aesthetic with smooth animations and glassmorphism.
 
-## 🛠 Tech Stack
+## Tech Stack
 
-- **Framework**: Next.js 15 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS v4, Shadcn/UI
 - **Animations**: Framer Motion
 - **Visualization**: Recharts (Treemap)
 - **State**: React Hooks, Server Actions
 
-## 📦 Installation
+## Installation
 
 ### Local Development
 
@@ -84,6 +84,6 @@ Whether you are auditing legacy code, onboarding to a new team, or reviewing an 
    docker run -p 3000:3000 codebase-x-ray
    ```
 
-## 📄 License
+## License
 
 MIT © 2026 Codebase X-Ray Team

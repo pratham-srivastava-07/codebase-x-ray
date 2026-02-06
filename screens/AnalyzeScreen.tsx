@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { Loader2, Search, Folder, ChevronRight, ChevronLeft } from "lucide-react";
 import { analyzeGitHubRepo } from "@/app/actions/analyze";

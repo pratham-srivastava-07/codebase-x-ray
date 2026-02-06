@@ -5,7 +5,7 @@ import { DirNode, FileNode } from "@/lib/parser/analyze";
 import { useTheme } from "next-themes";
 import { Card, CardContent } from "@/components/ui/card";
 
-import { memo } from "react";
+import React, { memo } from "react";
 
 interface CustomizedContentProps {
   x: number;
@@ -72,8 +72,8 @@ const Heatmap = memo(function Heatmap({
         aspectRatio={4 / 3}
         stroke={isDark ? "#121212" : "#fff"}
         fill="#8884d8"
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        content={(<CustomizedContent onSelect={onSelect} />) as any}
+        // @ts-expect-error - Treemap content prop typing is complex with custom props
+        content={(<CustomizedContent onSelect={onSelect} />) as unknown as React.ReactElement}
         animationDuration={800}
       >
         {/* Inject visual definitions */}
